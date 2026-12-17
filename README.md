@@ -50,7 +50,7 @@
 <h2 align="center">˚ ✧ by the numbers ✧ ˚</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Riya0305&show_icons=true&hide_border=true&bg_color=1a0f1d&title_color=ff8fb8&text_color=fbe9f0&icon_color=f6c1a7&ring_color=c9a7ff&border_radius=16&include_all_commits=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Riya0305&show_icons=true&hide_border=true&bg_color=1a0f1d&title_color=ff8fb8&text_color=fbe9f0&icon_color=f6c1a7&ring_color=c9a7ff&border_radius=16" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riya0305&layout=compact&hide_border=true&bg_color=1a0f1d&title_color=ff8fb8&text_color=fbe9f0&border_radius=16&langs_count=6" alt="Top languages"/>
 </p>
 <p align="center">
