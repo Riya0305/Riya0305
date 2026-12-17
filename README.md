@@ -30,11 +30,32 @@
 </p>
 <p align="center"><sub>♡ click a card to open the repo</sub></p>
 
-<h2 align="center">˚ ✧ my toolbox ✧ ˚</h2>
+<h2 align="center" id="toolbox">˚ ✧ my toolbox ✧ ˚</h2>
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,cpp,go,java,cs,js,ts,pytorch,tensorflow,sklearn,opencv,flask,aws,gcp,docker,linux,mysql,mongodb,githubactions,unity&perline=10&theme=dark" alt="Python, C++, Go, Java, C#, JavaScript, TypeScript, PyTorch, TensorFlow, scikit-learn, OpenCV, Flask, AWS, GCP, Docker, Linux, MySQL, MongoDB, GitHub Actions, Unity"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="46" title="Python" alt="Python"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="46" title="C++" alt="C++"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="46" title="Go" alt="Go"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="46" title="Java" alt="Java"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="46" title="C#" alt="C#"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="46" title="JavaScript" alt="JavaScript"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="46" title="TypeScript" alt="TypeScript"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="46" title="PyTorch" alt="PyTorch"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="46" title="TensorFlow" alt="TensorFlow"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="46" title="scikit-learn" alt="scikit-learn"/></a>
+  <br/>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="46" title="OpenCV" alt="OpenCV"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="46" title="Flask" alt="Flask"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="46" title="AWS" alt="AWS"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="46" title="Google Cloud (GCP)" alt="Google Cloud (GCP)"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="46" title="Docker" alt="Docker"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="46" title="Linux" alt="Linux"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="46" title="MySQL" alt="MySQL"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="46" title="MongoDB" alt="MongoDB"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="46" title="GitHub Actions" alt="GitHub Actions"/></a>
+  <a href="#toolbox"><img src="https://skillicons.dev/icons?i=unity&theme=dark" width="46" title="Unity" alt="Unity"/></a>
 </p>
+<p align="center"><sub>hover an icon to see the tool ✧</sub></p>
 
 <p align="center">
   <img src="./assets/skills.svg" width="100%" alt="Skills by category — languages: Python, C++, Go, Java, C#, JavaScript, TypeScript, SQL. AI and ML: PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, NumPy, Pandas, OpenCV, NLTK/VADER, Pytesseract. GenAI and LLMs: OpenAI API, AWS Bedrock, LangChain, RAG, FAISS, Sentence Transformers, MCP, agentic AI, LLM evaluation, prompt engineering, TinyLlama. Data and analytics: ETL pipelines, feature engineering, data reconciliation, regression, statistical analysis, FFT/spectral analysis, model benchmarking, Power BI, Tableau. Backend and cloud: Flask, REST APIs, Streamlit, BeautifulSoup, PyMuPDF, AWS, GCP, Docker, Linux, GitHub Actions, CI/CD. Databases: MySQL, MongoDB, SQL, FAISS. Automation: Dell Boomi, n8n, Power Automate, Copilot Studio, Unit4 Financials, AS400, Coda. Vision and XR: computer vision, CNNs, OCR, Unity, ARCore, ARKit, multimodal AI, spatial computing."/>
