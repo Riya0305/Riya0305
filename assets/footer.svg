@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="">
+<path fill="#ff8fb8" opacity="0.5"><animate attributeName="d" dur="9s" repeatCount="indefinite"
+ values="M0 60 Q300 20 600 60 T1200 60 V120 H0Z;M0 60 Q300 100 600 60 T1200 60 V120 H0Z;M0 60 Q300 20 600 60 T1200 60 V120 H0Z"/></path>
+<path fill="#c9a7ff" opacity="0.5"><animate attributeName="d" dur="7s" repeatCount="indefinite"
+ values="M0 80 Q300 110 600 80 T1200 80 V120 H0Z;M0 80 Q300 50 600 80 T1200 80 V120 H0Z;M0 80 Q300 110 600 80 T1200 80 V120 H0Z"/></path>
+<path fill="#1a0f1d"><animate attributeName="d" dur="11s" repeatCount="indefinite"
+ values="M0 95 Q300 80 600 95 T1200 95 V120 H0Z;M0 95 Q300 110 600 95 T1200 95 V120 H0Z;M0 95 Q300 80 600 95 T1200 95 V120 H0Z"/></path>
+<text x="600" y="113" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#fbe9f0">thanks for stopping by ♡</text>
+</svg>

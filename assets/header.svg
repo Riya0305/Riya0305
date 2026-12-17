@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hi, I'm Riya Jain">
+  <defs>
+    <linearGradient id="namegrad" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#fbe9f0"/><stop offset="0.45" stop-color="#ffb3cf"/><stop offset="1" stop-color="#c9a7ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120a14"/>
+      <stop offset="1" stop-color="#26132a"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="320" rx="22"/></clipPath>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#fbe9f0" opacity="0.08"/>
+    </pattern>
+    <clipPath id="t1"><rect x="128" y="196" height="40" width="0">
+      <animate attributeName="width" dur="12s" begin="0.6s" repeatCount="indefinite"
+        values="0;429;429;0;0" keyTimes="0;0.13;0.27;0.31;1"/></rect></clipPath>
+    <clipPath id="t2"><rect x="128" y="196" height="40" width="0">
+      <animate attributeName="width" dur="12s" begin="4.6s" repeatCount="indefinite"
+        values="0;357;357;0;0" keyTimes="0;0.13;0.27;0.31;1"/></rect></clipPath>
+    <clipPath id="t3"><rect x="128" y="196" height="40" width="0">
+      <animate attributeName="width" dur="12s" begin="8.6s" repeatCount="indefinite"
+        values="0;472;472;0;0" keyTimes="0;0.13;0.27;0.31;1"/></rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- drifting glow blobs -->
+    <g filter="url(#blur)">
+      <circle cx="980" cy="90" r="120" fill="#ff8fb8" opacity="0.55">
+        <animateTransform attributeName="transform" type="translate" dur="14s" repeatCount="indefinite"
+          values="0 0; -90 60; 30 110; 0 0"/>
+      </circle>
+      <circle cx="1080" cy="260" r="110" fill="#c9a7ff" opacity="0.45">
+        <animateTransform attributeName="transform" type="translate" dur="18s" repeatCount="indefinite"
+          values="0 0; -120 -70; -40 -20; 0 0"/>
+      </circle>
+      <circle cx="820" cy="300" r="90" fill="#f6c1a7" opacity="0.4">
+        <animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite"
+          values="0 0; 80 -90; 140 -10; 0 0"/>
+      </circle>
+    </g>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+
+    <!-- celestial orbits -->
+    <g transform="translate(960 160)" fill="none" stroke="#fbe9f0" stroke-opacity="0.18">
+      <circle r="70"/><circle r="105" stroke-dasharray="2 6"/><ellipse rx="150" ry="52" transform="rotate(-18)"/>
+      <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+        <circle cx="105" cy="0" r="5" fill="#ff8fb8" stroke="none"/></g>
+      <g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+        <circle cx="0" cy="-70" r="3.5" fill="#c9a7ff" stroke="none"/></g>
+      <path d="M-26 -30 A40 40 0 1 0 26 30 A32 32 0 1 1 -26 -30Z" fill="#fbe9f0" fill-opacity="0.9" stroke="none"/>
+    </g>
+
+    <!-- twinkling sparkles -->
+    <g><path transform="translate(760 64) scale(1)" d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#fbe9f0" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3s" begin="0s" repeatCount="indefinite"/></path><path transform="translate(1120 140) scale(0.7)" d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#ffb3cf" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4s" begin="1s" repeatCount="indefinite"/></path><path transform="translate(690 250) scale(0.6)" d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#c9a7ff" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="2s" repeatCount="indefinite"/></path><path transform="translate(620 90) scale(0.5)" d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#f6c1a7" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="4.5s" begin="0.5s" repeatCount="indefinite"/></path><path transform="translate(1150 270) scale(0.8)" d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#fbe9f0" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></path><path transform="translate(870 30) scale(0.55)" d="M0 -12 C1 -3 3 -1 12 0 C3 1 1 3 0 12 C-1 3 -3 1 -12 0 C-3 -1 -1 -3 0 -12Z" fill="#c9a7ff" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="2.4s" repeatCount="indefinite"/></path></g>
+
+    <!-- intro -->
+    <text x="80" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="5" fill="#ffb3cf">✧ HELLO, I'M</text>
+    <text x="74" y="172" font-family="Didot, 'Bodoni 72', 'Playfair Display', Georgia, serif" font-style="italic" font-size="84" font-weight="400" fill="url(#namegrad)">Riya Jain</text>
+    <g transform="translate(455 112)">
+      <path d="M0 -16 C1.5 -4 4 -1.5 16 0 C4 1.5 1.5 4 0 16 C-1.5 4 -4 1.5 -16 0 C-4 -1.5 -1.5 -4 0 -16Z" fill="#ffb3cf">
+        <animateTransform attributeName="transform" type="scale" values="0.7;1.15;0.7" dur="2.4s" repeatCount="indefinite"/></path>
+      <path transform="translate(22 -16)" d="M0 -7 C.7 -2 2 -.7 7 0 C2 .7 .7 2 0 7 C-.7 2 -2 .7 -7 0 C-2 -.7 -.7 -2 0 -7Z" fill="#c9a7ff">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></path>
+    </g>
+
+    <!-- typing taglines -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24">
+      <text x="80" y="224" fill="#c9a7ff">~/</text>
+      <text x="128" y="224" fill="#fbe9f0" clip-path="url(#t1)">ai intern @ quinn caterpillar</text>
+      <text x="128" y="224" fill="#fbe9f0" clip-path="url(#t2)">incoming mscs (ai) @ usc</text>
+      <text x="128" y="224" fill="#fbe9f0" clip-path="url(#t3)">exploring where ai meets finance</text>
+      <rect x="128" y="203" width="12" height="26" fill="#ff8fb8">
+        <animate attributeName="x" dur="12s" begin="0.6s" repeatCount="indefinite"
+          values="128;551;551;128;128;479;479;128;128;594;594;128;128"
+          keyTimes="0;0.13;0.27;0.31;0.333;0.463;0.603;0.643;0.667;0.797;0.937;0.977;1"/>
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;1"/>
+      </rect>
+    </g>
+
+    <!-- tags -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#fbe9f0">
+      <rect x="80" y="258" width="106" height="30" rx="15" fill="#fbe9f0" fill-opacity="0.05" stroke="#ffb3cf" stroke-opacity="0.45"/>
+      <text x="133" y="278" text-anchor="middle">AI · LLMs</text>
+      <rect x="196.5" y="258" width="132" height="30" rx="15" fill="#ff8fb8" fill-opacity="0.22" stroke="#ff8fb8" stroke-opacity="0.8"/>
+      <text x="262" y="278" text-anchor="middle">AI × Finance</text>
+      <rect x="338.5" y="258" width="81" height="30" rx="15" fill="#fbe9f0" fill-opacity="0.05" stroke="#ffb3cf" stroke-opacity="0.45"/>
+      <text x="379" y="278" text-anchor="middle">Python</text>
+      <rect x="429.5" y="258" width="115" height="30" rx="15" fill="#fbe9f0" fill-opacity="0.05" stroke="#ffb3cf" stroke-opacity="0.45"/>
+      <text x="487" y="278" text-anchor="middle">TypeScript</text>
+    </g>
+  </g>
+</svg>
